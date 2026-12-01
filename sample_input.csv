@@ -1,0 +1,6 @@
+component_id,component_name,category,quantity,unit_price,supplier_id
+101,Resistor,Passive,500,2.50,1
+102,Capacitor,Passive,300,5.00,1
+103,Arduino Board,Microcontroller,50,450.00,2
+104,LED,Optoelectronic,1000,1.50,2
+105,Transistor,Semiconductor,200,8.00,1
